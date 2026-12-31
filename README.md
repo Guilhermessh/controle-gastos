@@ -2,11 +2,21 @@
 
 API para anotar os gastos do dia a dia, separar por categoria e ver o total do mês.
 
-Feita com Java 21 e Spring Boot. Por enquanto usa o banco H2 em memória, então os dados somem quando a aplicação para.
+Feita com Java 21, Spring Boot e PostgreSQL.
 
 ## Como rodar
 
-Precisa ter o Java 21 instalado.
+Precisa ter o Java 21 e o PostgreSQL instalados.
+
+Primeiro crie o banco:
+
+```sql
+create database gastos;
+```
+
+O projeto usa o usuário `postgres` com a senha `postgres`. Se a sua for outra, coloque nas variáveis `DB_USER` e `DB_PASSWORD`.
+
+Depois é só rodar (a tabela é criada sozinha):
 
 ```
 .\mvnw.cmd spring-boot:run
